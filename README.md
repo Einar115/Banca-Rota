@@ -1,0 +1,1 @@
+a neobank application with angular and spring boot
